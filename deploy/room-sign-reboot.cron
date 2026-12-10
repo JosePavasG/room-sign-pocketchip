@@ -1,0 +1,2 @@
+# /etc/cron.d/room-sign-reboot: restart the board every night so it starts each day clean.
+0 22 * * * root /sbin/shutdown -r now

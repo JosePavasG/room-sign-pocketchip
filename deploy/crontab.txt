@@ -1,0 +1,5 @@
+DISPLAY=:0
+XAUTHORITY=/home/chip/.Xauthority
+LANG=C.UTF-8
+# Kiosk: as soon as the screen is up, keep it awake and keep the sign running (it is restarted if it ever stops).
+@reboot until xset q >/dev/null 2>&1; do sleep 2; done; while true; do xset s off -dpms s noblank; python3 /home/chip/room_sign.py; sleep 3; done
